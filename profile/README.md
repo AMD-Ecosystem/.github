@@ -1,0 +1,1 @@
+AMD-Ecosystem is a GitHub organization created to serve as the unified public home for AMD's open-source AI and ML software libraries. It hosts GPU-accelerated projects spanning domains such as Simulation, Finance, LLM Extension, Life Science, Data Science, and Standalone utilities — all optimized for AMD hardware including MI300 and MI355 accelerators.
